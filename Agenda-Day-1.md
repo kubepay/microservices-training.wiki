@@ -65,7 +65,7 @@
 
 ---
 
-### Spring Boot! [02:00] _02:00 PM to 04:00 PM_
+### Spring Boot! [01:30] _03:00 PM to 04:30 PM_
 
 * Introduction 
   - The Hello World Application is a typical start to learning any language. Here we are going to build a Spring Boot application from scratch. All you need for this is a text editor and you might want to take some notes because after this tutorial you will be writing your own application in your very first exercise.
@@ -91,11 +91,11 @@
 
 ---
 
-### Spring Boot Tools (Spring CLI, Actuator, Developer Tools) [00:30] _04:00 PM to 04:30 PM_
+### Spring Boot Tools (Spring CLI, Actuator, Developer Tools) [00:15] _04:30 PM to 04:45 PM_
 
 ---
 
-### Q&A  _04:30 PM onwards_ 
+### Q&A  _04:45 PM onwards_ 
 
 ---
 
