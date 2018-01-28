@@ -11,6 +11,11 @@
 * Inter Process Communications
 * Microservice Transaction Management
 
+## Microservice Design Principles
+* Designing small microservices
+* Designing independent microservices
+* Designing resilient microservices
+
 ## Introduction
 * Course Introduction
 * Lab Setup
