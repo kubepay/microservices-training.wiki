@@ -33,8 +33,25 @@
   - Discussion of Maven 3 usage, configurations and properties 
 * Installing IntelliJ Idea 2017 on windows
   - Tips and tricks while IntelliJ
-* Installing Spring CLI on Windows
-  - Tips and tricks while Spring CLI
+
+## Spring Framework and Testing Primer
+* Dependecy Injection - IOC
+* Understanding Tight Coupling
+* Constructor and Setter Injection
+* Autowiring - @Component, @Autowired, @Primary
+* SLF4J - logback, Ignore SLF4J Errors
+* @Component vs @Service vs @Repository vs @Controller
+* Read values from external properties file
+* Creating a Simple REST Controller
+* Understanding AOP - Pointcut, Advice (@Before, @After, @AfterReturning, @AfterThrowing ), Aspect and Join Point
+* Spring Security
+* Spring JDBC and Spring JPA , Spring Data JPA
+* Unit Testing with JUnit 4 - Setup, Test and Assertion
+* Mocking with Mockito - @Mock, @InjectMocks, @RunWith
+* Unit Testing Spring Application - Spring JUnitRunner
+* Integration Testing with MockMVC
+* CRUD operations with Testing
+* Spring Data Rest
 
 ## Spring Boot!
 
@@ -59,19 +76,9 @@
 * Building Your First Real World Application
   - In the previous exercise you built your first Spring Boot application from scratch. In this exercise we are going to take some of the tools and concepts we learned in the section and build a more full featured web application.
 
+* 
 
 
 
 
-
-
-## 
-
-## Modern Spring: Spring Boot, Spring Data, and Spring Data REST
-* Explains the fundamental nature and purpose of Spring Boot, beginning with the very basics.
-* Guided explanation of Spring Boot web applications, WAR deployment, and Thymeleaf templating
-* Guided explanation of Spring Boot web applications utilizing JSPs, RESTful services, JSON, and XML
-* Adding Spring Data JPA to a Spring Boot application.
-* Adding Spring Data REST to a Spring Boot application.
-* Lab 1 - Create a Spring Boot Application
 
