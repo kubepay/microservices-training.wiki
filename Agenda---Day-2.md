@@ -1,4 +1,11 @@
 
+###  Microservice Design Principles
+* Inter Process Communications :
+* Microservice Transaction Management
+* Designing small microservices
+* Designing independent microservices
+* Designing resilient microservices
+
 Spring Cloud
 02:39:56
 A brief explanation of the Spring family of projects, where Spring Cloud fits in, and why Netflix technology is featured so much.
