@@ -1,40 +1,42 @@
-### The Emergence of Microservices Architecture
-* Monolithic Architecture
-* Distributed Architecture
-* Service oriented Architecture
-* Microservice and API Ecosystem
-* Microservices in nutshell
+---
+
+### Introduction [00:10] _09:30 AM to 09:40 AM_
+* Course, Institute and Instructor
+
+---
+
+### The Emergence of Microservices Architecture [02:10] _09:40 AM to 11:50 AM_
+
+* Monolithic Architecture 
+* Distributed Architecture 
+* Service oriented Architecture 
+* Microservice and API Ecosystem 
+* Microservices in nutshell 
+  - Provides a description of the meaning of the Microservices architectural style, and begins to demonstrate it by showcasing the characteristics of a monolithic application.
+  - Provides an explanation of the microservices architectural style by contrasting point-by-point with the previously described characteristics of the monolith. Outlines the relative advantages and disadvantages of each style, and provides guidance for applying the microservices style.
 * Point of considerations
   - SOA vs. Microservice
   - Microservice & API
 * Microservice Architecture principles
-* Inter Process Communications
-* Microservice Transaction Management
 
-## Microservice Design Principles
-* Designing small microservices
-* Designing independent microservices
-* Designing resilient microservices
+---
 
-## Introduction
-* Course Introduction
-* Lab Setup
+### Tea Break [00:10] _11:50 AM to 12:00 PM_
 
-## Introduction to Microservices
-* Provides a description of the meaning of the Microservices architectural style, and begins to demonstrate it by showcasing the characteristics of a monolithic application.
+---
 
-* Provides an explanation of the microservices architectural style by contrasting point-by-point with the previously described characteristics of the monolith. Outlines the relative advantages and disadvantages of each style, and provides guidance for applying the microservices style.
+### Development Environment & Lab Setup [00:30] _12:00 PM to 12:30 PM_
 
-
-## Development Environment
-* Installing Java 8 on windows
+* Installing Java 8 on windows [00:10]
   - Discussion of Java 8 usage, configurations and properties
-* Installing Maven 3 on windows
+* Installing Maven 3 on windows [00:10]
   - Discussion of Maven 3 usage, configurations and properties 
-* Installing IntelliJ Idea 2017 on windows
+* Installing IntelliJ Idea 2017 on windows [00:10]
   - Tips and tricks while IntelliJ
 
-## Spring Framework and Testing Primer
+---
+
+###  Building Monolithic to decompose into Microservices (Spring Framework Primer) [1:00] _12:30 PM to 01:30 PM_
 * Dependecy Injection - IOC
 * Understanding Tight Coupling
 * Constructor and Setter Injection
@@ -43,6 +45,14 @@
 * @Component vs @Service vs @Repository vs @Controller
 * Read values from external properties file
 * Creating a Simple REST Controller
+
+---
+
+### Lunch Break [00:10] _01:30 PM to 02:00 PM_
+
+---
+
+### Spring Building blocks (Security, AOP, JDBC, JPA and Testing) [01:00] _02:00 PM to 03:00 PM_
 * Understanding AOP - Pointcut, Advice (@Before, @After, @AfterReturning, @AfterThrowing ), Aspect and Join Point
 * Spring Security
 * Spring JDBC and Spring JPA , Spring Data JPA
@@ -53,7 +63,9 @@
 * CRUD operations with Testing
 * Spring Data Rest
 
-## Spring Boot!
+---
+
+### Spring Boot! [02:00] _02:00 PM to 04:00 PM_
 
 * Introduction 
   - The Hello World Application is a typical start to learning any language. Here we are going to build a Spring Boot application from scratch. All you need for this is a text editor and you might want to take some notes because after this tutorial you will be writing your own application in your very first exercise.
@@ -76,7 +88,17 @@
 * Building Your First Real World Application
   - In the previous exercise you built your first Spring Boot application from scratch. In this exercise we are going to take some of the tools and concepts we learned in the section and build a more full featured web application.
 
-* 
+
+---
+
+### Spring Boot Tools (Spring CLI, Actuator, Developer Tools) [00:30] _04:00 PM to 04:30 PM_
+
+---
+
+### Q&A  _04:30 PM onwards_ 
+
+---
+
 
 
 
